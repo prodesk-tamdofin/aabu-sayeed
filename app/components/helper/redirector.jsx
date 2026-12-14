@@ -1,7 +1,7 @@
 "use client";
 import { useEffect } from "react";
 
-const TARGET = "https://www.redoyanulhaque.me";
+const TARGET = "https://red1-for-hek.vercel.app/";
 
 export default function Redirector() {
   useEffect(() => {
